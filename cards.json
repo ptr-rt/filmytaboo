@@ -1,0 +1,922 @@
+[
+ {
+  "w": "Sholay",
+  "x": [
+   "Gabbar",
+   "Jai",
+   "Veeru",
+   "Basanti",
+   "Ramgarh"
+  ]
+ },
+ {
+  "w": "Dilwale Dulhania Le Jayenge",
+  "x": [
+   "Raj",
+   "Simran",
+   "train",
+   "Shah Rukh",
+   "mustard"
+  ]
+ },
+ {
+  "w": "Lagaan",
+  "x": [
+   "cricket",
+   "Aamir",
+   "British",
+   "tax",
+   "Bhuvan"
+  ]
+ },
+ {
+  "w": "3 Idiots",
+  "x": [
+   "college",
+   "Aamir",
+   "engineering",
+   "Rancho",
+   "all is well"
+  ]
+ },
+ {
+  "w": "Dangal",
+  "x": [
+   "wrestling",
+   "Aamir",
+   "daughters",
+   "Phogat",
+   "medal"
+  ]
+ },
+ {
+  "w": "Hera Pheri",
+  "x": [
+   "Baburao",
+   "Akshay",
+   "Paresh",
+   "money",
+   "phone"
+  ]
+ },
+ {
+  "w": "Om Shanti Om",
+  "x": [
+   "Deepika",
+   "Shah Rukh",
+   "reincarnation",
+   "Farah",
+   "Shanti"
+  ]
+ },
+ {
+  "w": "Jab We Met",
+  "x": [
+   "Geet",
+   "Kareena",
+   "Shahid",
+   "train",
+   "Bhatinda"
+  ]
+ },
+ {
+  "w": "Andaz Apna Apna",
+  "x": [
+   "Aamir",
+   "Salman",
+   "Teja",
+   "Gogo",
+   "comedy"
+  ]
+ },
+ {
+  "w": "Zindagi Na Milegi Dobara",
+  "x": [
+   "Spain",
+   "friends",
+   "Hrithik",
+   "road trip",
+   "tomatoes"
+  ]
+ },
+ {
+  "w": "Queen",
+  "x": [
+   "Kangana",
+   "Paris",
+   "honeymoon",
+   "wedding",
+   "Rani"
+  ]
+ },
+ {
+  "w": "Chak De! India",
+  "x": [
+   "hockey",
+   "Shah Rukh",
+   "coach",
+   "women",
+   "Kabir"
+  ]
+ },
+ {
+  "w": "Amitabh Bachchan",
+  "x": [
+   "Big B",
+   "KBC",
+   "tall",
+   "angry",
+   "Abhishek"
+  ]
+ },
+ {
+  "w": "Shah Rukh Khan",
+  "x": [
+   "King",
+   "SRK",
+   "Mannat",
+   "romance",
+   "Gauri"
+  ]
+ },
+ {
+  "w": "Salman Khan",
+  "x": [
+   "Bhai",
+   "Dabangg",
+   "shirtless",
+   "Bigg Boss",
+   "unmarried"
+  ]
+ },
+ {
+  "w": "Deepika Padukone",
+  "x": [
+   "Ranveer",
+   "Padmaavat",
+   "Piku",
+   "badminton",
+   "tall"
+  ]
+ },
+ {
+  "w": "Alia Bhatt",
+  "x": [
+   "Ranbir",
+   "Raazi",
+   "Gangubai",
+   "Mahesh",
+   "Student"
+  ]
+ },
+ {
+  "w": "Madhuri Dixit",
+  "x": [
+   "dance",
+   "Dhak Dhak",
+   "smile",
+   "Ek Do Teen",
+   "Nene"
+  ]
+ },
+ {
+  "w": "Govinda",
+  "x": [
+   "dance",
+   "comedy",
+   "Coolie",
+   "David Dhawan",
+   "Partner"
+  ]
+ },
+ {
+  "w": "Sridevi",
+  "x": [
+   "Chandni",
+   "Mr. India",
+   "Hawa Hawai",
+   "Janhvi",
+   "snake"
+  ]
+ },
+ {
+  "w": "Gabbar Singh",
+  "x": [
+   "Sholay",
+   "villain",
+   "Amjad",
+   "dacoit",
+   "Thakur"
+  ]
+ },
+ {
+  "w": "Mogambo",
+  "x": [
+   "Mr. India",
+   "Amrish",
+   "villain",
+   "khush",
+   "Anil"
+  ]
+ },
+ {
+  "w": "Circuit",
+  "x": [
+   "Munna Bhai",
+   "Arshad",
+   "sidekick",
+   "Sanjay",
+   "hospital"
+  ]
+ },
+ {
+  "w": "Poo",
+  "x": [
+   "K3G",
+   "Kareena",
+   "fashion",
+   "Hrithik",
+   "Kajol"
+  ]
+ },
+ {
+  "w": "Chaiyya Chaiyya",
+  "x": [
+   "train",
+   "Malaika",
+   "Dil Se",
+   "Shah Rukh",
+   "roof"
+  ]
+ },
+ {
+  "w": "Jai Ho",
+  "x": [
+   "Slumdog",
+   "Rahman",
+   "Oscar",
+   "millionaire",
+   "song"
+  ]
+ },
+ {
+  "w": "Kajra Re",
+  "x": [
+   "Aishwarya",
+   "Amitabh",
+   "Abhishek",
+   "eyes",
+   "dance"
+  ]
+ },
+ {
+  "w": "Interval",
+  "x": [
+   "popcorn",
+   "break",
+   "movie",
+   "half",
+   "theatre"
+  ]
+ },
+ {
+  "w": "Item song",
+  "x": [
+   "dance",
+   "special",
+   "appearance",
+   "glamour",
+   "number"
+  ]
+ },
+ {
+  "w": "Playback singer",
+  "x": [
+   "voice",
+   "song",
+   "studio",
+   "actor",
+   "lip sync"
+  ]
+ },
+ {
+  "w": "Filmfare",
+  "x": [
+   "award",
+   "trophy",
+   "black lady",
+   "ceremony",
+   "best"
+  ]
+ },
+ {
+  "w": "Stuntman",
+  "x": [
+   "action",
+   "double",
+   "danger",
+   "hero",
+   "fight"
+  ]
+ },
+ {
+  "w": "Kuch Kuch Hota Hai",
+  "x": [
+   "Rahul",
+   "Anjali",
+   "friendship",
+   "college",
+   "Kajol"
+  ]
+ },
+ {
+  "w": "Kabhi Khushi Kabhie Gham",
+  "x": [
+   "family",
+   "Karan",
+   "Amitabh",
+   "London",
+   "K3G"
+  ]
+ },
+ {
+  "w": "Mughal-e-Azam",
+  "x": [
+   "Akbar",
+   "Salim",
+   "Anarkali",
+   "Madhubala",
+   "emperor"
+  ]
+ },
+ {
+  "w": "Munna Bhai MBBS",
+  "x": [
+   "Sanjay",
+   "doctor",
+   "Circuit",
+   "hug",
+   "hospital"
+  ]
+ },
+ {
+  "w": "PK",
+  "x": [
+   "alien",
+   "Aamir",
+   "Anushka",
+   "God",
+   "remote"
+  ]
+ },
+ {
+  "w": "Bajrangi Bhaijaan",
+  "x": [
+   "Salman",
+   "Munni",
+   "Pakistan",
+   "girl",
+   "Hanuman"
+  ]
+ },
+ {
+  "w": "Gully Boy",
+  "x": [
+   "rap",
+   "Ranveer",
+   "Alia",
+   "Mumbai",
+   "Murad"
+  ]
+ },
+ {
+  "w": "Swades",
+  "x": [
+   "NASA",
+   "Shah Rukh",
+   "village",
+   "return",
+   "electricity"
+  ]
+ },
+ {
+  "w": "Don",
+  "x": [
+   "Shah Rukh",
+   "Amitabh",
+   "police",
+   "eleven countries",
+   "gangster"
+  ]
+ },
+ {
+  "w": "Barfi!",
+  "x": [
+   "Ranbir",
+   "Priyanka",
+   "deaf",
+   "Darjeeling",
+   "sweet"
+  ]
+ },
+ {
+  "w": "Stree",
+  "x": [
+   "ghost",
+   "Shraddha",
+   "Rajkummar",
+   "Chanderi",
+   "woman"
+  ]
+ },
+ {
+  "w": "Drishyam",
+  "x": [
+   "Ajay",
+   "family",
+   "police",
+   "alibi",
+   "cable"
+  ]
+ },
+ {
+  "w": "Jawan",
+  "x": [
+   "Shah Rukh",
+   "Atlee",
+   "Nayanthara",
+   "bald",
+   "jail"
+  ]
+ },
+ {
+  "w": "Pathaan",
+  "x": [
+   "Shah Rukh",
+   "John",
+   "Deepika",
+   "spy",
+   "comeback"
+  ]
+ },
+ {
+  "w": "Padmaavat",
+  "x": [
+   "Deepika",
+   "Ranveer",
+   "Shahid",
+   "queen",
+   "Bhansali"
+  ]
+ },
+ {
+  "w": "Aamir Khan",
+  "x": [
+   "perfectionist",
+   "Lagaan",
+   "Dangal",
+   "Khan",
+   "Kiran"
+  ]
+ },
+ {
+  "w": "Hrithik Roshan",
+  "x": [
+   "dance",
+   "Krrish",
+   "Greek God",
+   "thumb",
+   "Koi Mil Gaya"
+  ]
+ },
+ {
+  "w": "Akshay Kumar",
+  "x": [
+   "Khiladi",
+   "Twinkle",
+   "action",
+   "Canada",
+   "Hera Pheri"
+  ]
+ },
+ {
+  "w": "Ranveer Singh",
+  "x": [
+   "Deepika",
+   "energy",
+   "outfits",
+   "Simmba",
+   "Bajirao"
+  ]
+ },
+ {
+  "w": "Ranbir Kapoor",
+  "x": [
+   "Alia",
+   "Animal",
+   "Rishi",
+   "Rockstar",
+   "Barfi"
+  ]
+ },
+ {
+  "w": "Priyanka Chopra",
+  "x": [
+   "Miss World",
+   "Nick",
+   "Quantico",
+   "Hollywood",
+   "Desi Girl"
+  ]
+ },
+ {
+  "w": "Kareena Kapoor",
+  "x": [
+   "Bebo",
+   "Saif",
+   "Poo",
+   "Geet",
+   "Karisma"
+  ]
+ },
+ {
+  "w": "Katrina Kaif",
+  "x": [
+   "Vicky",
+   "Sheila",
+   "British",
+   "Salman",
+   "Tiger"
+  ]
+ },
+ {
+  "w": "Rajinikanth",
+  "x": [
+   "Thalaiva",
+   "Tamil",
+   "sunglasses",
+   "Robot",
+   "style"
+  ]
+ },
+ {
+  "w": "Irrfan Khan",
+  "x": [
+   "Lunchbox",
+   "Piku",
+   "Maqbool",
+   "eyes",
+   "Hollywood"
+  ]
+ },
+ {
+  "w": "Karan Johar",
+  "x": [
+   "director",
+   "Dharma",
+   "coffee",
+   "nepotism",
+   "producer"
+  ]
+ },
+ {
+  "w": "Anil Kapoor",
+  "x": [
+   "Jhakaas",
+   "Mr. India",
+   "Sonam",
+   "young",
+   "moustache"
+  ]
+ },
+ {
+  "w": "Baburao",
+  "x": [
+   "Hera Pheri",
+   "Paresh",
+   "glasses",
+   "landlord",
+   "dhoti"
+  ]
+ },
+ {
+  "w": "Basanti",
+  "x": [
+   "Sholay",
+   "Hema",
+   "talkative",
+   "tonga",
+   "Dhanno"
+  ]
+ },
+ {
+  "w": "Geet",
+  "x": [
+   "Jab We Met",
+   "Kareena",
+   "talkative",
+   "train",
+   "Bhatinda"
+  ]
+ },
+ {
+  "w": "Chulbul Pandey",
+  "x": [
+   "Dabangg",
+   "Salman",
+   "police",
+   "sunglasses",
+   "Robin Hood"
+  ]
+ },
+ {
+  "w": "Manjulika",
+  "x": [
+   "Bhool Bhulaiyaa",
+   "ghost",
+   "Vidya",
+   "dance",
+   "Bengali"
+  ]
+ },
+ {
+  "w": "Jadoo",
+  "x": [
+   "alien",
+   "Koi Mil Gaya",
+   "Hrithik",
+   "blue",
+   "sunlight"
+  ]
+ },
+ {
+  "w": "Chatur",
+  "x": [
+   "3 Idiots",
+   "speech",
+   "Silencer",
+   "student",
+   "Omi"
+  ]
+ },
+ {
+  "w": "Tum Hi Ho",
+  "x": [
+   "Aashiqui",
+   "Arijit",
+   "umbrella",
+   "love",
+   "sad"
+  ]
+ },
+ {
+  "w": "Senorita",
+  "x": [
+   "Spain",
+   "Zindagi",
+   "dance",
+   "Hrithik",
+   "Farhan"
+  ]
+ },
+ {
+  "w": "Kala Chashma",
+  "x": [
+   "sunglasses",
+   "black",
+   "Katrina",
+   "Sidharth",
+   "wedding"
+  ]
+ },
+ {
+  "w": "London Thumakda",
+  "x": [
+   "Queen",
+   "wedding",
+   "Kangana",
+   "England",
+   "dance"
+  ]
+ },
+ {
+  "w": "Munni Badnaam Hui",
+  "x": [
+   "Dabangg",
+   "Malaika",
+   "item",
+   "Salman",
+   "balm"
+  ]
+ },
+ {
+  "w": "Lungi Dance",
+  "x": [
+   "Chennai Express",
+   "Honey Singh",
+   "Rajinikanth",
+   "Shah Rukh",
+   "south"
+  ]
+ },
+ {
+  "w": "Kesariya",
+  "x": [
+   "Brahmastra",
+   "Arijit",
+   "saffron",
+   "Ranbir",
+   "Alia"
+  ]
+ },
+ {
+  "w": "Balam Pichkari",
+  "x": [
+   "Holi",
+   "colour",
+   "Deepika",
+   "Ranbir",
+   "water"
+  ]
+ },
+ {
+  "w": "Chennai Express",
+  "x": [
+   "train",
+   "Shah Rukh",
+   "Deepika",
+   "south",
+   "Rohit Shetty"
+  ]
+ },
+ {
+  "w": "Monsoon song",
+  "x": [
+   "rain",
+   "saree",
+   "wet",
+   "romance",
+   "dance"
+  ]
+ },
+ {
+  "w": "Climax",
+  "x": [
+   "end",
+   "fight",
+   "final",
+   "scene",
+   "villain"
+  ]
+ },
+ {
+  "w": "Sequel",
+  "x": [
+   "part two",
+   "next",
+   "again",
+   "franchise",
+   "original"
+  ]
+ },
+ {
+  "w": "Remake",
+  "x": [
+   "copy",
+   "original",
+   "South",
+   "new",
+   "old"
+  ]
+ },
+ {
+  "w": "Box office",
+  "x": [
+   "collection",
+   "crore",
+   "ticket",
+   "hit",
+   "flop"
+  ]
+ },
+ {
+  "w": "Cameo",
+  "x": [
+   "small",
+   "guest",
+   "appearance",
+   "role",
+   "surprise"
+  ]
+ },
+ {
+  "w": "Dialogue",
+  "x": [
+   "line",
+   "speak",
+   "famous",
+   "script",
+   "actor"
+  ]
+ },
+ {
+  "w": "Flashback",
+  "x": [
+   "past",
+   "memory",
+   "before",
+   "story",
+   "scene"
+  ]
+ },
+ {
+  "w": "Villain",
+  "x": [
+   "bad",
+   "hero",
+   "evil",
+   "fight",
+   "Mogambo"
+  ]
+ },
+ {
+  "w": "Censor board",
+  "x": [
+   "certificate",
+   "cut",
+   "ban",
+   "rating",
+   "CBFC"
+  ]
+ },
+ {
+  "w": "Trailer",
+  "x": [
+   "teaser",
+   "preview",
+   "release",
+   "YouTube",
+   "promotion"
+  ]
+ },
+ {
+  "w": "Choreographer",
+  "x": [
+   "dance",
+   "steps",
+   "Farah",
+   "Saroj",
+   "song"
+  ]
+ },
+ {
+  "w": "Director",
+  "x": [
+   "action",
+   "cut",
+   "film",
+   "Hirani",
+   "camera"
+  ]
+ },
+ {
+  "w": "Autograph",
+  "x": [
+   "sign",
+   "fan",
+   "star",
+   "pen",
+   "selfie"
+  ]
+ },
+ {
+  "w": "Premiere",
+  "x": [
+   "red carpet",
+   "first",
+   "screening",
+   "release",
+   "stars"
+  ]
+ },
+ {
+  "w": "Blockbuster",
+  "x": [
+   "hit",
+   "money",
+   "success",
+   "flop",
+   "collection"
+  ]
+ },
+ {
+  "w": "Red carpet",
+  "x": [
+   "walk",
+   "award",
+   "dress",
+   "photos",
+   "Cannes"
+  ]
+ }
+]
