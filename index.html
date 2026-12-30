@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Filmy Taboo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@500;800&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#10263f;color:#fff4d6;font:500 18px Mukta,sans-serif;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));touch-action:manipulation}
+section{max-width:520px;margin:auto;display:flex;flex-direction:column;gap:12px}
+[hidden]{display:none!important}
+h1,h2,#word{font-family:'Rozha One',serif;font-weight:400}
+h1{color:#ffb62e;font-size:2.6rem}
+input,select,button{font:inherit;width:100%;padding:12px;border-radius:8px;border:2px solid #ffb62e}
+button{background:#ffb62e;color:#10263f;font-weight:800;cursor:pointer}
+#card{background:#fff4d6;color:#10263f;border-radius:14px;overflow:hidden;text-align:center}
+#word{background:#c4165c;color:#fff;font-size:2rem;padding:18px 8px}
+#banned{list-style:none;padding:12px;font-size:1.5rem;font-weight:800;line-height:1.8}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+#buzz{background:#d92d20;border-color:#d92d20;color:#fff}
+#ok{background:#12a071;border-color:#12a071;color:#fff}
+li{margin-left:20px}
+</style></head><body>
+<section id="home">
+  <h1>Filmy Taboo</h1>
+  <p>One player gives clues without saying the word or any banned word. Someone from the other team watches the screen and taps Taboo on a slip.</p>
+  <input id="a" placeholder="Team A name" maxlength="20">
+  <input id="b" placeholder="Team B name" maxlength="20">
+  <label>Turn length <select id="secs"><option>45</option><option selected>60</option><option>90</option></select></label>
+  <label>Turns per team <select id="rounds"><option>2</option><option selected>3</option><option>5</option></select></label>
+  <button id="start">Start match</button>
+  <h2>Past matches</h2><ul id="history"></ul>
+</section>
+<section id="ready" hidden><h2 id="who"></h2><p id="tally"></p><p>Hand the phone to the clue giver.</p><button id="go">Start turn</button></section>
+<section id="play" hidden>
+  <h2 id="time"></h2>
+  <div id="card"><div id="word"></div><ul id="banned"></ul></div>
+  <div class="row"><button id="buzz">Taboo −1</button><button id="skip">Skip</button><button id="ok">Got it +1</button></div>
+</section>
+<section id="end" hidden><h1 id="winner"></h1><p id="final"></p><button id="back">New match</button></section>
+<script>
+const CARDS=`Sholay:Gabbar,Jai,Veeru,Basanti,Ramgarh
+Dilwale Dulhania Le Jayenge:Raj,Simran,train,Shah Rukh,mustard
+Lagaan:cricket,Aamir,British,tax,Bhuvan
+3 Idiots:college,Aamir,engineering,Rancho,all is well
+Dangal:wrestling,Aamir,daughters,Phogat,medal
+Hera Pheri:Baburao,Akshay,Paresh,money,phone
+Om Shanti Om:Deepika,Shah Rukh,reincarnation,Farah,Shanti
+Jab We Met:Geet,Kareena,Shahid,train,Bhatinda
+Andaz Apna Apna:Aamir,Salman,Teja,Gogo,comedy
+Zindagi Na Milegi Dobara:Spain,friends,Hrithik,road trip,tomatoes
+Queen:Kangana,Paris,honeymoon,wedding,Rani
+Chak De! India:hockey,Shah Rukh,coach,women,Kabir
+Amitabh Bachchan:Big B,KBC,tall,angry,Abhishek
+Shah Rukh Khan:King,SRK,Mannat,romance,Gauri
+Salman Khan:Bhai,Dabangg,shirtless,Bigg Boss,unmarried
+Deepika Padukone:Ranveer,Padmaavat,Piku,badminton,tall
+Alia Bhatt:Ranbir,Raazi,Gangubai,Mahesh,Student
+Madhuri Dixit:dance,Dhak Dhak,smile,Ek Do Teen,Nene
+Govinda:dance,comedy,Coolie,David Dhawan,Partner
+Sridevi:Chandni,Mr. India,Hawa Hawai,Janhvi,snake
+Gabbar Singh:Sholay,villain,Amjad,dacoit,Thakur
+Mogambo:Mr. India,Amrish,villain,khush,Anil
+Circuit:Munna Bhai,Arshad,sidekick,Sanjay,hospital
+Poo:K3G,Kareena,fashion,Hrithik,Kajol
+Chaiyya Chaiyya:train,Malaika,Dil Se,Shah Rukh,roof
+Jai Ho:Slumdog,Rahman,Oscar,millionaire,song
+Kajra Re:Aishwarya,Amitabh,Abhishek,eyes,dance
+Interval:popcorn,break,movie,half,theatre
+Item song:dance,special,appearance,glamour,number
+Playback singer:voice,song,studio,actor,lip sync
+Filmfare:award,trophy,black lady,ceremony,best
+Stuntman:action,double,danger,hero,fight`.split("\n").map(l=>{const[w,x]=l.split(":");return{w,x:x.split(",")}});
+const $=id=>document.getElementById(id);
+const load=()=>{try{return JSON.parse(localStorage.getItem("taboo_history"))||[]}catch{return[]}};
+const save=h=>{try{localStorage.setItem("taboo_history",JSON.stringify(h))}catch{}};
+let teams,score,turn,turns,deck=[],timer,end,locked;
+const show=id=>["home","ready","play","end"].forEach(s=>$(s).hidden=s!==id);
+const li=t=>Object.assign(document.createElement("li"),{textContent:t});
+const tally=()=>`${teams[0]} ${score[0]}, ${teams[1]} ${score[1]}`;
+function history(){const h=load();$("history").replaceChildren(...(h.length?h:["None yet."]).map(li))}
+function ready(){$("who").textContent=teams[turn%2]+"'s turn";$("tally").textContent=tally();show("ready")}
+function next(){
+  if(!deck.length){deck=[...CARDS];for(let i=deck.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[deck[i],deck[j]]=[deck[j],deck[i]]}}
+  const c=deck.pop();$("word").textContent=c.w;$("banned").replaceChildren(...c.x.map(li));
+}
+function act(p){
+  if(locked)return;locked=true;
+  score[turn%2]+=p;navigator.vibrate?.(p<0?300:50);next();
+  setTimeout(()=>locked=false,400);
+}
+function clock(){
+  const left=Math.ceil((end-Date.now())/1000);
+  $("time").textContent=`${left}s · ${teams[turn%2]} ${score[turn%2]}`;
+  if(left>0)return;
+  clearInterval(timer);navigator.vibrate?.([200,100,200]);
+  if(++turn<turns)return ready();
+  const win=score[0]===score[1]?"It's a tie":teams[score[0]>score[1]?0:1]+" wins";
+  $("winner").textContent=win;$("final").textContent=tally();
+  save([`${new Date().toLocaleDateString()}: ${tally()}`,...load()].slice(0,10));show("end");
+}
+$("start").onclick=()=>{teams=[$("a").value.trim()||"Team A",$("b").value.trim()||"Team B"];score=[0,0];turn=0;turns=2*$("rounds").value;ready()};
+$("go").onclick=()=>{locked=false;next();end=Date.now()+1000*$("secs").value;show("play");clock();timer=setInterval(clock,250)};
+$("ok").onclick=()=>act(1);$("buzz").onclick=()=>act(-1);$("skip").onclick=()=>act(0);
+$("back").onclick=()=>{history();show("home")};
+history();
+</script>
+</body></html>
